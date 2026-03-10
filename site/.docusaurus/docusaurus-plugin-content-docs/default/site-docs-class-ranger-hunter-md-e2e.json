@@ -1,0 +1,22 @@
+{
+  "unversionedId": "class/ranger/hunter",
+  "id": "class/ranger/hunter",
+  "title": "Hunter (пример структуры)",
+  "description": "Пример страницы подкласса рейнджера — только структура.",
+  "source": "@site/docs/class/ranger/hunter.md",
+  "sourceDirName": "class/ranger",
+  "slug": "/class/ranger/hunter",
+  "permalink": "/class/ranger/hunter",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Hunter (пример структуры)",
+    "description": "Пример страницы подкласса рейнджера — только структура."
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Beast Master (пример структуры)",
+    "permalink": "/class/ranger/beast-master"
+  }
+}

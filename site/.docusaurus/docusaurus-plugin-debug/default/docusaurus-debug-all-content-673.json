@@ -1,0 +1,282 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/",
+          "tagsPath": "/tags",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\ilsyr\\Desktop\\Projects\\Rules DND\\site\\sidebars.js",
+          "contentPath": "C:\\Users\\ilsyr\\Desktop\\Projects\\Rules DND\\site\\docs",
+          "contentPathLocalized": "C:\\Users\\ilsyr\\Desktop\\Projects\\Rules DND\\site\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "unversionedId": "all-rules",
+              "id": "all-rules",
+              "title": "Все домашние правила (импорт)",
+              "description": "Это заглушка для импортированного файла \"Все домашние правила.docx\".",
+              "source": "@site/docs/all-rules.md",
+              "sourceDirName": ".",
+              "slug": "/all-rules",
+              "permalink": "/all-rules",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Все домашние правила (импорт)"
+              }
+            },
+            {
+              "unversionedId": "class/fighter/champion",
+              "id": "class/fighter/champion",
+              "title": "Champion (пример)",
+              "description": "Страница для примера класса \"Fighter -> Champion\".",
+              "source": "@site/docs/class/fighter/champion.md",
+              "sourceDirName": "class/fighter",
+              "slug": "/class/fighter/champion",
+              "permalink": "/class/fighter/champion",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Champion (пример)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Beast Master (пример структуры)",
+                "permalink": "/class/ranger/beast-master"
+              },
+              "next": {
+                "title": "Combat (структура)",
+                "permalink": "/rules/combat"
+              }
+            },
+            {
+              "unversionedId": "class/ranger/beast-master",
+              "id": "class/ranger/beast-master",
+              "title": "Beast Master (пример структуры)",
+              "description": "Структура страницы подкласса.",
+              "source": "@site/docs/class/ranger/beast-master.md",
+              "sourceDirName": "class/ranger",
+              "slug": "/class/ranger/beast-master",
+              "permalink": "/class/ranger/beast-master",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Beast Master (пример структуры)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Hunter (пример структуры)",
+                "permalink": "/class/ranger/hunter"
+              },
+              "next": {
+                "title": "Champion (пример)",
+                "permalink": "/class/fighter/champion"
+              }
+            },
+            {
+              "unversionedId": "class/ranger/hunter",
+              "id": "class/ranger/hunter",
+              "title": "Hunter (пример структуры)",
+              "description": "Пример страницы подкласса рейнджера — только структура.",
+              "source": "@site/docs/class/ranger/hunter.md",
+              "sourceDirName": "class/ranger",
+              "slug": "/class/ranger/hunter",
+              "permalink": "/class/ranger/hunter",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Hunter (пример структуры)",
+                "description": "Пример страницы подкласса рейнджера — только структура."
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Beast Master (пример структуры)",
+                "permalink": "/class/ranger/beast-master"
+              }
+            },
+            {
+              "unversionedId": "index",
+              "id": "index",
+              "title": "Домашние правила DnD",
+              "description": "Здесь будет список и навигация по собранным homebrew-правилам.",
+              "source": "@site/docs/index.md",
+              "sourceDirName": ".",
+              "slug": "/",
+              "permalink": "/",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Домашние правила DnD",
+                "slug": "/"
+              }
+            },
+            {
+              "unversionedId": "rules/combat",
+              "id": "rules/combat",
+              "title": "Combat (структура)",
+              "description": "Раздел с правилами боя — только структура для теста.",
+              "source": "@site/docs/rules/combat.md",
+              "sourceDirName": "rules",
+              "slug": "/rules/combat",
+              "permalink": "/rules/combat",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Combat (структура)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Champion (пример)",
+                "permalink": "/class/fighter/champion"
+              },
+              "next": {
+                "title": "Spells (пример)",
+                "permalink": "/rules/spells"
+              }
+            },
+            {
+              "unversionedId": "rules/healing-death",
+              "id": "rules/healing-death",
+              "title": "Лечение и смерть",
+              "description": "Зависимость от комплекта целителя",
+              "source": "@site/docs/rules/healing-death.md",
+              "sourceDirName": "rules",
+              "slug": "/rules/healing-death",
+              "permalink": "/rules/healing-death",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Лечение и смерть"
+              }
+            },
+            {
+              "unversionedId": "rules/intoxication",
+              "id": "rules/intoxication",
+              "title": "Опьянение",
+              "description": "Опьянение происходит поэтапно, по мере того как выпивающий движется к потере сознания. Он находится в особом состоянии, известном как «опьянённый». Оно измеряется в 10 степенях. Напиток может дать существу одну или несколько степеней опьянения, как указано в описании этого напитка.",
+              "source": "@site/docs/rules/intoxication.md",
+              "sourceDirName": "rules",
+              "slug": "/rules/intoxication",
+              "permalink": "/rules/intoxication",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Опьянение"
+              }
+            },
+            {
+              "unversionedId": "rules/spells",
+              "id": "rules/spells",
+              "title": "Spells (пример)",
+              "description": "Страница-структура для магических правил.",
+              "source": "@site/docs/rules/spells.md",
+              "sourceDirName": "rules",
+              "slug": "/rules/spells",
+              "permalink": "/rules/spells",
+              "draft": false,
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "title": "Spells (пример)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Combat (структура)",
+                "permalink": "/rules/combat"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "category",
+                "label": "Classes",
+                "items": [
+                  {
+                    "type": "category",
+                    "label": "Ranger",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "class/ranger/hunter"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "class/ranger/beast-master"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  },
+                  {
+                    "type": "category",
+                    "label": "Fighter",
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "class/fighter/champion"
+                      }
+                    ],
+                    "collapsed": true,
+                    "collapsible": true
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Rules",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "rules/combat"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "rules/spells"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [],
+      "blogListPaginated": [],
+      "blogTags": {},
+      "blogTagsListPath": "/blog/tags",
+      "blogTagsPaginated": []
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": null
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

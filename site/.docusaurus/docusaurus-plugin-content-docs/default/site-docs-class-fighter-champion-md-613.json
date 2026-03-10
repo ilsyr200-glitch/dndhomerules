@@ -1,0 +1,25 @@
+{
+  "unversionedId": "class/fighter/champion",
+  "id": "class/fighter/champion",
+  "title": "Champion (пример)",
+  "description": "Страница для примера класса \"Fighter -> Champion\".",
+  "source": "@site/docs/class/fighter/champion.md",
+  "sourceDirName": "class/fighter",
+  "slug": "/class/fighter/champion",
+  "permalink": "/class/fighter/champion",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Champion (пример)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Beast Master (пример структуры)",
+    "permalink": "/class/ranger/beast-master"
+  },
+  "next": {
+    "title": "Combat (структура)",
+    "permalink": "/rules/combat"
+  }
+}

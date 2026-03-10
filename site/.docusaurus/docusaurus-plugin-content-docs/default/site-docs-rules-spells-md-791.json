@@ -1,0 +1,21 @@
+{
+  "unversionedId": "rules/spells",
+  "id": "rules/spells",
+  "title": "Spells (пример)",
+  "description": "Страница-структура для магических правил.",
+  "source": "@site/docs/rules/spells.md",
+  "sourceDirName": "rules",
+  "slug": "/rules/spells",
+  "permalink": "/rules/spells",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Spells (пример)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Combat (структура)",
+    "permalink": "/rules/combat"
+  }
+}

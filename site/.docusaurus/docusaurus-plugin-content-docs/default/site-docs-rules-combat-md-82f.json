@@ -1,0 +1,25 @@
+{
+  "unversionedId": "rules/combat",
+  "id": "rules/combat",
+  "title": "Combat (структура)",
+  "description": "Раздел с правилами боя — только структура для теста.",
+  "source": "@site/docs/rules/combat.md",
+  "sourceDirName": "rules",
+  "slug": "/rules/combat",
+  "permalink": "/rules/combat",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Combat (структура)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Champion (пример)",
+    "permalink": "/class/fighter/champion"
+  },
+  "next": {
+    "title": "Spells (пример)",
+    "permalink": "/rules/spells"
+  }
+}

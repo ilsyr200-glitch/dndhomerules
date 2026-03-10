@@ -1,0 +1,16 @@
+{
+  "unversionedId": "rules/healing-death",
+  "id": "rules/healing-death",
+  "title": "Лечение и смерть",
+  "description": "Зависимость от комплекта целителя",
+  "source": "@site/docs/rules/healing-death.md",
+  "sourceDirName": "rules",
+  "slug": "/rules/healing-death",
+  "permalink": "/rules/healing-death",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Лечение и смерть"
+  }
+}

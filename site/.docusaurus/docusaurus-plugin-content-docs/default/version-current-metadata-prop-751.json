@@ -1,0 +1,128 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "category",
+        "label": "Classes",
+        "items": [
+          {
+            "type": "category",
+            "label": "Ranger",
+            "items": [
+              {
+                "type": "link",
+                "label": "Hunter (пример структуры)",
+                "href": "/class/ranger/hunter",
+                "docId": "class/ranger/hunter"
+              },
+              {
+                "type": "link",
+                "label": "Beast Master (пример структуры)",
+                "href": "/class/ranger/beast-master",
+                "docId": "class/ranger/beast-master"
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          },
+          {
+            "type": "category",
+            "label": "Fighter",
+            "items": [
+              {
+                "type": "link",
+                "label": "Champion (пример)",
+                "href": "/class/fighter/champion",
+                "docId": "class/fighter/champion"
+              }
+            ],
+            "collapsed": true,
+            "collapsible": true
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Rules",
+        "items": [
+          {
+            "type": "link",
+            "label": "Combat (структура)",
+            "href": "/rules/combat",
+            "docId": "rules/combat"
+          },
+          {
+            "type": "link",
+            "label": "Spells (пример)",
+            "href": "/rules/spells",
+            "docId": "rules/spells"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "all-rules": {
+      "id": "all-rules",
+      "title": "Все домашние правила (импорт)",
+      "description": "Это заглушка для импортированного файла \"Все домашние правила.docx\"."
+    },
+    "class/fighter/champion": {
+      "id": "class/fighter/champion",
+      "title": "Champion (пример)",
+      "description": "Страница для примера класса \"Fighter -> Champion\".",
+      "sidebar": "tutorialSidebar"
+    },
+    "class/ranger/beast-master": {
+      "id": "class/ranger/beast-master",
+      "title": "Beast Master (пример структуры)",
+      "description": "Структура страницы подкласса.",
+      "sidebar": "tutorialSidebar"
+    },
+    "class/ranger/hunter": {
+      "id": "class/ranger/hunter",
+      "title": "Hunter (пример структуры)",
+      "description": "Пример страницы подкласса рейнджера — только структура.",
+      "sidebar": "tutorialSidebar"
+    },
+    "index": {
+      "id": "index",
+      "title": "Домашние правила DnD",
+      "description": "Здесь будет список и навигация по собранным homebrew-правилам."
+    },
+    "rules/combat": {
+      "id": "rules/combat",
+      "title": "Combat (структура)",
+      "description": "Раздел с правилами боя — только структура для теста.",
+      "sidebar": "tutorialSidebar"
+    },
+    "rules/healing-death": {
+      "id": "rules/healing-death",
+      "title": "Лечение и смерть",
+      "description": "Зависимость от комплекта целителя"
+    },
+    "rules/intoxication": {
+      "id": "rules/intoxication",
+      "title": "Опьянение",
+      "description": "Опьянение происходит поэтапно, по мере того как выпивающий движется к потере сознания. Он находится в особом состоянии, известном как «опьянённый». Оно измеряется в 10 степенях. Напиток может дать существу одну или несколько степеней опьянения, как указано в описании этого напитка."
+    },
+    "rules/spells": {
+      "id": "rules/spells",
+      "title": "Spells (пример)",
+      "description": "Страница-структура для магических правил.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

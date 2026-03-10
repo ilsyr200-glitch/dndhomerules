@@ -1,0 +1,16 @@
+{
+  "unversionedId": "rules/intoxication",
+  "id": "rules/intoxication",
+  "title": "Опьянение",
+  "description": "Опьянение происходит поэтапно, по мере того как выпивающий движется к потере сознания. Он находится в особом состоянии, известном как «опьянённый». Оно измеряется в 10 степенях. Напиток может дать существу одну или несколько степеней опьянения, как указано в описании этого напитка.",
+  "source": "@site/docs/rules/intoxication.md",
+  "sourceDirName": "rules",
+  "slug": "/rules/intoxication",
+  "permalink": "/rules/intoxication",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Опьянение"
+  }
+}

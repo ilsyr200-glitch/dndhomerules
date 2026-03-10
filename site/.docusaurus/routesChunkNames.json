@@ -1,0 +1,88 @@
+{
+  "/__docusaurus/debug-763": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/__docusaurus/debug/config-546": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/__docusaurus/debug/content-ced": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    },
+    "allContent": "allContent---docusaurus-debug-content-246-9aa"
+  },
+  "/__docusaurus/debug/globalData-099": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/__docusaurus/debug/metadata-96e": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/__docusaurus/debug/registry-9bc": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/__docusaurus/debug/routes-5b7": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debug-157-82c"
+    }
+  },
+  "/-a9b": {
+    "__comp": "__comp---theme-doc-page-1-be-9be",
+    "__context": {
+      "plugin": "plugin---19-e-a4c"
+    },
+    "versionMetadata": "versionMetadata---935-fcf"
+  },
+  "/-134": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---c-37-d02"
+  },
+  "/all-rules-5c1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---all-rules-479-5bb"
+  },
+  "/class/fighter/champion-61a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---class-fighter-champion-613-bd4"
+  },
+  "/class/ranger/beast-master-cf3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---class-ranger-beast-masterc-79-9c3"
+  },
+  "/class/ranger/hunter-d97": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---class-ranger-huntere-2-e-b9f"
+  },
+  "/rules/combat-efe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---rules-combat-82-f-1eb"
+  },
+  "/rules/healing-death-584": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---rules-healing-death-98-d-782"
+  },
+  "/rules/intoxication-7a8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---rules-intoxication-08-a-437"
+  },
+  "/rules/spells-497": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---rules-spells-791-00a"
+  }
+}

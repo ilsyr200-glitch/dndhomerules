@@ -1,0 +1,25 @@
+{
+  "unversionedId": "class/ranger/beast-master",
+  "id": "class/ranger/beast-master",
+  "title": "Beast Master (пример структуры)",
+  "description": "Структура страницы подкласса.",
+  "source": "@site/docs/class/ranger/beast-master.md",
+  "sourceDirName": "class/ranger",
+  "slug": "/class/ranger/beast-master",
+  "permalink": "/class/ranger/beast-master",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Beast Master (пример структуры)"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Hunter (пример структуры)",
+    "permalink": "/class/ranger/hunter"
+  },
+  "next": {
+    "title": "Champion (пример)",
+    "permalink": "/class/fighter/champion"
+  }
+}

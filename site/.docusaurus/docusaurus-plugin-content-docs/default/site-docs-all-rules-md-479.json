@@ -1,0 +1,16 @@
+{
+  "unversionedId": "all-rules",
+  "id": "all-rules",
+  "title": "Все домашние правила (импорт)",
+  "description": "Это заглушка для импортированного файла \"Все домашние правила.docx\".",
+  "source": "@site/docs/all-rules.md",
+  "sourceDirName": ".",
+  "slug": "/all-rules",
+  "permalink": "/all-rules",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Все домашние правила (импорт)"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "unversionedId": "index",
+  "id": "index",
+  "title": "Домашние правила DnD",
+  "description": "Здесь будет список и навигация по собранным homebrew-правилам.",
+  "source": "@site/docs/index.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Домашние правила DnD",
+    "slug": "/"
+  }
+}
